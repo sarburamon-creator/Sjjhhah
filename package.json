@@ -1,0 +1,23 @@
+{
+  "name": "fplayt-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot pentru asistent fplayt cu analiza intrebari din poze si regulament",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "openai": "^4.28.0",
+    "pdf-parse": "^1.1.1",
+    "dotenv": "^16.4.1",
+    "axios": "^1.6.7",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
